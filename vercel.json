@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "functions": {
+    "pages/api/chat.ts": {
+      "maxDuration": 30
+    },
+    "pages/api/evaluate.ts": {
+      "maxDuration": 15
+    }
+  }
+}
